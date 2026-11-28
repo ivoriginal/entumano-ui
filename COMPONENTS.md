@@ -23,6 +23,7 @@ Análisis de `elcongresoentumano` (uso real en rutas/componentes) cruzado con el
 | `LeyCard` | home, catálogo | prop `as` para el `Link` del router; hijos = extras |
 | `LogoHemiciclo` | header, favicon | SVG `currentColor` |
 | `ApoyoCapsula` / `ApoyoBotones` | todas las webs React | barra móvil + cápsula escritorio con scroll; botones blancos fijos; `onApoyo` para analítica; texto por props. Las Cortes (vanilla) copian el CSS de `ApoyoCapsula.css` |
+| `AvisoCookies` | todas las webs | aviso de analítica: barra fija abajo, Rechazar y Aceptar con el mismo peso; texto (con el `Link` a privacidad) como `children`; la web decide cuándo montarlo y guarda la elección en `onAceptar` / `onRechazar`. Publica su alto en `--ds-alto-aviso` y pone `ds-con-aviso` en `<body>`: `ApoyoCapsula` sube sola y cualquier botón fijo (chat) puede usar `calc(var(--ds-alto-aviso, 0px) + …)`. Las Cortes (vanilla) copian el CSS |
 | `PillElecciones` | hero de Congreso, Senado, Cortes | cuenta atrás 29N → constitución → legislatura; `as` para el `Link`; textos por props (y plantillas opcionales `plantillaElecciones` / `plantillaConstitucion` / `plantillaLegislatura` con `{dias}` y `{fecha}` para idiomas con otro orden, p. ej. euskera); fechas únicas en `fechas-29n.ts` (`ELECCIONES_29N`, `CONSTITUCION_CORTES`, `faseCiclo`). Las Cortes (vanilla) copian el CSS |
 | `EtiquetaRelacion` | programas | sin Popover de Radix; `label` + `explicacion` por props |
 

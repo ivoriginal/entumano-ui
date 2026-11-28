@@ -1,0 +1,76 @@
+/* Aviso de analítica: barra fija abajo. Mismo diseño en las tres webs (Las Cortes, vanilla, copia este CSS). */
+.ds-aviso {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 50;
+  border-top: 1px solid var(--line);
+  background: color-mix(in srgb, var(--surface) 97%, transparent);
+  backdrop-filter: blur(8px);
+  padding: 14px 0 calc(14px + env(safe-area-inset-bottom));
+}
+
+.ds-aviso-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.ds-aviso-texto {
+  margin: 0;
+  max-width: 52rem;
+  color: var(--text-muted);
+  font: var(--weight-regular) var(--text-sm) / 1.5 var(--font-body);
+}
+
+.ds-aviso-texto a {
+  color: var(--ink);
+  font-weight: var(--weight-medium);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ds-aviso-acciones {
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+/* Los dos botones iguales: rechazar no puede quedar en segundo plano. */
+.ds-aviso-btn {
+  flex: 1 1 0;
+  min-width: 7.5rem;
+  min-height: 44px;
+  padding: 9px 16px;
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-md);
+  background: var(--ink);
+  color: var(--surface);
+  font: var(--weight-semibold) var(--text-sm) / var(--leading-snug) var(--font-body);
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.ds-aviso-btn:hover {
+  opacity: 0.88;
+}
+
+.ds-aviso-btn:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+@media (min-width: 720px) {
+  .ds-aviso-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+  }
+
+  .ds-aviso-acciones {
+    width: auto;
+  }
+}

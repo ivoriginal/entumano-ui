@@ -47,6 +47,9 @@ export type { EtiquetaRelacionProps } from "./components/EtiquetaRelacion/Etique
 export { ApoyoCapsula, ApoyoBotones } from "./components/ApoyoCapsula/ApoyoCapsula";
 export type { ApoyoCapsulaProps, ApoyoBotonesProps, RedApoyo } from "./components/ApoyoCapsula/ApoyoCapsula";
 
+export { AvisoCookies, VAR_ALTO_AVISO, CLASE_CON_AVISO } from "./components/AvisoCookies/AvisoCookies";
+export type { AvisoCookiesProps } from "./components/AvisoCookies/AvisoCookies";
+
 export { PillElecciones } from "./components/PillElecciones/PillElecciones";
 export type { PillEleccionesProps, PillEleccionesTextos } from "./components/PillElecciones/PillElecciones";
 export { ELECCIONES_29N, CONSTITUCION_CORTES, faseCiclo } from "./lib/fechas-29n";
