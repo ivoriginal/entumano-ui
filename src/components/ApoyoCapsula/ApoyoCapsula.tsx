@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import "./ApoyoCapsula.css";
 
 const PATREON_URL = "https://patreon.com/ivoriginal";
-const KOFI_URL = "https://ko-fi.com/ivitodr";
+const KOFI_URL = "https://ko-fi.com/ivoriginal";
 
 export type RedApoyo = "patreon" | "kofi";
 
