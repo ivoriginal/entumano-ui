@@ -61,10 +61,10 @@ export function AvisoCookies({
           {children}
         </p>
         <div className="ds-aviso-acciones">
-          <button type="button" className="ds-btn ds-aviso-btn" onClick={onRechazar}>
+          <button type="button" className="ds-btn ds-btn--ghost ds-aviso-btn" onClick={onRechazar}>
             {etiquetaRechazar}
           </button>
-          <button type="button" className="ds-btn ds-aviso-btn" onClick={onAceptar}>
+          <button type="button" className="ds-btn ds-btn--ghost ds-aviso-btn" onClick={onAceptar}>
             {etiquetaAceptar}
           </button>
         </div>
