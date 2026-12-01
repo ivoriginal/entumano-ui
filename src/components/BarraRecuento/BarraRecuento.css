@@ -9,7 +9,7 @@
 
 .ds-recuento__seg--si { background: var(--good-fill); }
 .ds-recuento__seg--no { background: var(--bad-fill); }
-.ds-recuento__seg--abstencion { background: var(--near-fill); }
+.ds-recuento__seg--abstencion { background: var(--near-bar); }
 .ds-recuento__seg--ausente { background: var(--ausente); }
 
 .ds-recuento__legend {

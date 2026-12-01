@@ -26,6 +26,8 @@ export type ColorTokens = {
   /** Fondos sólidos con tinta clara (≥4,5:1) */
   goodFill: string;
   nearFill: string;
+  /** Ámbar para barras y gráficos (sin texto encima). */
+  nearBar: string;
   badFill: string;
   ausente: string;
 };
@@ -44,6 +46,7 @@ export const lightColors: ColorTokens = {
   bad: "#9f1510",
   goodFill: "#1b7a4e",
   nearFill: "#8a6a12",
+  nearBar: "#e09a1a",
   badFill: "#9f1510",
   ausente: "#75726d",
 };
@@ -62,6 +65,7 @@ export const darkColors: ColorTokens = {
   bad: "#ff6b5c",
   goodFill: "#1b7a4e",
   nearFill: "#8a6a12",
+  nearBar: "#e0b04d",
   badFill: "#9f1510",
   ausente: "#9a9893",
 };
