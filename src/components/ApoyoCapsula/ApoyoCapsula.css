@@ -42,6 +42,20 @@
   backdrop-filter: blur(8px);
 }
 
+/* Móvil: también sale al bajar por la página (no nada más entrar), igual que la cápsula de escritorio. */
+@media (max-width: 639px) {
+  .ds-apoyo {
+    visibility: hidden;
+    transform: translateY(100%);
+    transition: transform 0.2s, visibility 0.2s;
+  }
+
+  .ds-apoyo--visible {
+    visibility: visible;
+    transform: none;
+  }
+}
+
 /* Móvil: «Apoya el proyecto» centrado encima de los dos botones. */
 .ds-apoyo-texto {
   grid-column: 1 / -1;

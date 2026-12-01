@@ -85,17 +85,17 @@ function useVisibleAlBajar(apareceTras: number, margenPie: number) {
 export type ApoyoCapsulaProps = ComunProps & {
   /** Texto de la cápsula y `aria-label` (ya traducido por la web). */
   etiqueta?: string;
-  /** En escritorio, pantallas de scroll antes de aparecer. */
+  /** Pantallas de scroll antes de aparecer (móvil y escritorio). */
   apareceTras?: number;
-  /** En escritorio, px desde el final de la página a partir de los cuales se esconde. */
+  /** Px desde el final de la página a partir de los cuales se esconde. */
   margenPie?: number;
   /** Fuerza la cápsula visible (stories, tests). */
   siempreVisible?: boolean;
 };
 
 /**
- * Apoyo fijo: barra inferior en móvil (siempre) y cápsula abajo a la izquierda en escritorio, que sale
- * al bajar por la página y se esconde cerca del pie. La web que lo monte debe dejar ~4,5rem de
+ * Apoyo fijo: barra inferior en móvil y cápsula abajo a la izquierda en escritorio. Las dos salen al
+ * bajar por la página y se esconden cerca del pie; mientras se ven, `<html>` lleva `ds-con-apoyo`. La web que lo monte debe dejar ~4,5rem de
  * `padding-bottom` en móvil.
  */
 export function ApoyoCapsula({
@@ -107,6 +107,12 @@ export function ApoyoCapsula({
 }: ApoyoCapsulaProps) {
   const visibleScroll = useVisibleAlBajar(apareceTras, margenPie);
   const visible = siempreVisible || visibleScroll;
+  // Clase en <html> mientras se ve: otros botones fijos (el chat) pueden subir por encima.
+  useEffect(() => {
+    const raiz = document.documentElement;
+    raiz.classList.toggle("ds-con-apoyo", visible);
+    return () => raiz.classList.remove("ds-con-apoyo");
+  }, [visible]);
   return (
     <nav aria-label={etiqueta} className={["ds-apoyo", visible ? "ds-apoyo--visible" : ""].filter(Boolean).join(" ")}>
       <span className="ds-apoyo-texto">{etiqueta}</span>
