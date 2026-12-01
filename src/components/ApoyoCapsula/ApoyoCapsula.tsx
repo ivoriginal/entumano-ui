@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import "../Button/Button.css";
 import "./ApoyoCapsula.css";
 
 const PATREON_URL = "https://patreon.com/ivoriginal";
@@ -35,11 +36,11 @@ function IconKofi() {
 function Botones({ onApoyo, patreonHref = PATREON_URL, kofiHref = KOFI_URL }: ComunProps) {
   return (
     <>
-      <a className="ds-apoyo-btn" href={patreonHref} target="_blank" rel="noopener noreferrer" onClick={() => onApoyo?.("patreon")}>
+      <a className="ds-btn ds-apoyo-btn" href={patreonHref} target="_blank" rel="noopener noreferrer" onClick={() => onApoyo?.("patreon")}>
         <IconPatreon />
         Patreon
       </a>
-      <a className="ds-apoyo-btn" href={kofiHref} target="_blank" rel="noopener noreferrer" onClick={() => onApoyo?.("kofi")}>
+      <a className="ds-btn ds-apoyo-btn" href={kofiHref} target="_blank" rel="noopener noreferrer" onClick={() => onApoyo?.("kofi")}>
         <IconKofi />
         Ko-fi
       </a>

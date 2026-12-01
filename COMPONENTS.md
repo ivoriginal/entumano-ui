@@ -45,7 +45,7 @@ shadcn tiene ~40 primitivos; **uso real** es corto:
 
 | Primitivo | Imports | Prioridad |
 |-----------|---------|-----------|
-| `Button` | 24 | ya en DS |
+| `Button` | 24 | ya en DS. **Estilo único** (desde v0.0.12): el de los botones del aviso de cookies, 44 px, letra semibold `--text-sm` y `--radius-md`. Lo usan también `AvisoCookies` y `ApoyoBotones`/`ApoyoCapsula` (`.ds-btn`). Variantes: sólido (por defecto), `ghost` (sin relleno, misma forma) y `sm` (36 px, filas densas) |
 | `DropdownMenu` | 4 | alta |
 | `Dialog` | 3 | alta |
 | `Input` / `Label` / `Textarea` | 2–1 | alta (feedback) |
