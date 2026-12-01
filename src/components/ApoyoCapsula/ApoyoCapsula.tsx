@@ -95,7 +95,7 @@ export type ApoyoCapsulaProps = ComunProps & {
 
 /**
  * Apoyo fijo: barra inferior en móvil y cápsula abajo a la izquierda en escritorio. Las dos salen al
- * bajar por la página y se esconden cerca del pie; mientras se ven, `<html>` lleva `ds-con-apoyo`. La web que lo monte debe dejar ~4,5rem de
+ * bajar por la página y se esconden cerca del pie; mientras se ven, `<body>` lleva `ds-con-apoyo`. La web que lo monte debe dejar ~4,5rem de
  * `padding-bottom` en móvil.
  */
 export function ApoyoCapsula({
@@ -107,9 +107,9 @@ export function ApoyoCapsula({
 }: ApoyoCapsulaProps) {
   const visibleScroll = useVisibleAlBajar(apareceTras, margenPie);
   const visible = siempreVisible || visibleScroll;
-  // Clase en <html> mientras se ve: otros botones fijos (el chat) pueden subir por encima.
+  // Clase en <body> mientras se ve (como `ds-con-aviso`): otros botones fijos (el chat) pueden subir por encima.
   useEffect(() => {
-    const raiz = document.documentElement;
+    const raiz = document.body;
     raiz.classList.toggle("ds-con-apoyo", visible);
     return () => raiz.classList.remove("ds-con-apoyo");
   }, [visible]);
