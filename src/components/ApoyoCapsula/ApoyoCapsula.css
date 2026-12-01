@@ -1,4 +1,20 @@
-/* Botones: el mismo .ds-btn de toda la familia (Button.css). */
+/* Botones: misma forma y letra que .ds-btn (Button.css), pero blancos fijos (también en oscuro):
+   no compiten con los botones de acción de la página. */
+.ds-btn.ds-apoyo-btn {
+  border-color: #e5e5e5;
+  background: #fff;
+  color: #171717;
+}
+
+.ds-btn.ds-apoyo-btn:hover {
+  opacity: 1;
+  border-color: #a3a3a3;
+  background: #f5f5f5;
+}
+
+.ds-btn.ds-apoyo-btn:focus-visible {
+  outline-color: var(--ink);
+}
 
 .ds-apoyo-icono {
   width: 16px;
