@@ -59,7 +59,8 @@
   gap: 8px;
 }
 
-/* Los dos botones iguales (rechazar no puede quedar en segundo plano). Estilo: .ds-btn (Button.css). */
+/* Los dos botones iguales (rechazar no puede quedar en segundo plano) y sin relleno: el aviso no debe
+   competir con la acción principal de la página. Estilo: .ds-btn.ds-btn--ghost (Button.css). */
 .ds-aviso-btn {
   flex: 1 1 0;
   min-width: 7.5rem;
