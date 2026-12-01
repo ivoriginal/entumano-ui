@@ -87,6 +87,13 @@
     transform: none;
   }
 
+  /* Dentro de la cápsula redonda, los botones también son redondos y más bajos. */
+  .ds-apoyo .ds-apoyo-btn {
+    min-height: 36px;
+    padding: 6px 14px;
+    border-radius: var(--radius-pill);
+  }
+
   .ds-apoyo-texto {
     display: inline;
     color: var(--ink);
