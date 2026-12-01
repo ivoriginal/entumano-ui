@@ -1,33 +1,19 @@
-/* Botones: blancos fijos (también en oscuro). En claro los separa el borde. */
-.ds-apoyo-btn {
-  --apoyo-bg: #fff;
-  --apoyo-bg-hover: #f5f5f5;
-  --apoyo-ink: #171717;
-  --apoyo-line: #e5e5e5;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  padding: 8px 12px;
-  border: 1px solid var(--apoyo-line);
-  border-radius: var(--radius-sm);
-  background: var(--apoyo-bg);
-  color: var(--apoyo-ink);
-  font: var(--weight-semibold) var(--text-sm) / var(--leading-snug) var(--font-body);
-  white-space: nowrap;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background 0.15s, border-color 0.15s;
+/* Botones: misma forma y letra que .ds-btn (Button.css), pero blancos fijos (también en oscuro):
+   no compiten con los botones de acción de la página. */
+.ds-btn.ds-apoyo-btn {
+  border-color: #e5e5e5;
+  background: #fff;
+  color: #171717;
 }
 
-.ds-apoyo-btn:hover {
-  background: var(--apoyo-bg-hover);
+.ds-btn.ds-apoyo-btn:hover {
+  opacity: 1;
   border-color: #a3a3a3;
+  background: #f5f5f5;
 }
 
-.ds-apoyo-btn:focus-visible {
-  outline: 2px solid var(--ink);
-  outline-offset: 2px;
+.ds-btn.ds-apoyo-btn:focus-visible {
+  outline-color: var(--ink);
 }
 
 .ds-apoyo-icono {
@@ -56,12 +42,26 @@
   backdrop-filter: blur(8px);
 }
 
-.ds-apoyo-texto {
-  display: none;
+/* Móvil: también sale al bajar por la página (no nada más entrar), igual que la cápsula de escritorio. */
+@media (max-width: 639px) {
+  .ds-apoyo {
+    visibility: hidden;
+    transform: translateY(100%);
+    transition: transform 0.2s, visibility 0.2s;
+  }
+
+  .ds-apoyo--visible {
+    visibility: visible;
+    transform: none;
+  }
 }
 
-.ds-apoyo .ds-apoyo-btn {
-  padding: 10px 12px;
+/* Móvil: «Apoya el proyecto» centrado encima de los dos botones. */
+.ds-apoyo-texto {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--text-muted);
+  font: var(--weight-semibold) 12px / 1.2 var(--font-body);
 }
 
 /* Escritorio: cápsula abajo a la izquierda */
@@ -93,10 +93,6 @@
     font: var(--weight-medium) var(--text-sm) / var(--leading-snug) var(--font-body);
   }
 
-  .ds-apoyo .ds-apoyo-btn {
-    padding: 6px 12px;
-    border-radius: var(--radius-pill);
-  }
 }
 
 /* Con el aviso de cookies abierto (AvisoCookies), la barra/cápsula sube y queda encima. */

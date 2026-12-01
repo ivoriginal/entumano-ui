@@ -1,3 +1,4 @@
+import "../Button/Button.css";
 import "./AvisoCookies.css";
 import { useEffect, useId, useRef, type ReactNode } from "react";
 
@@ -60,10 +61,10 @@ export function AvisoCookies({
           {children}
         </p>
         <div className="ds-aviso-acciones">
-          <button type="button" className="ds-aviso-btn" onClick={onRechazar}>
+          <button type="button" className="ds-btn ds-aviso-btn" onClick={onRechazar}>
             {etiquetaRechazar}
           </button>
-          <button type="button" className="ds-aviso-btn" onClick={onAceptar}>
+          <button type="button" className="ds-btn ds-aviso-btn" onClick={onAceptar}>
             {etiquetaAceptar}
           </button>
         </div>

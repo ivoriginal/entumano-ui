@@ -25,6 +25,27 @@
   font: var(--weight-regular) var(--text-sm) / 1.5 var(--font-body);
 }
 
+/* Móvil: más compacto, para que con la cápsula de apoyo encima (nunca tapada) se siga viendo la página. */
+@media (max-width: 639px) {
+  .ds-aviso {
+    padding-top: 10px;
+  }
+
+  .ds-aviso-inner {
+    gap: 8px;
+  }
+
+  .ds-aviso-texto {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  .ds-aviso .ds-btn {
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+}
+
 .ds-aviso-texto a {
   color: var(--cta);
   font-weight: var(--weight-medium);
@@ -38,28 +59,10 @@
   gap: 8px;
 }
 
-/* Los dos botones iguales: rechazar no puede quedar en segundo plano. Tinta de acción --cta (no --ink: el bridge lo deja sin valor). */
+/* Los dos botones iguales (rechazar no puede quedar en segundo plano). Estilo: .ds-btn (Button.css). */
 .ds-aviso-btn {
   flex: 1 1 0;
   min-width: 7.5rem;
-  min-height: 44px;
-  padding: 9px 16px;
-  border: 1px solid var(--cta);
-  border-radius: var(--radius-md);
-  background: var(--cta);
-  color: var(--cta-ink);
-  font: var(--weight-semibold) var(--text-sm) / var(--leading-snug) var(--font-body);
-  cursor: pointer;
-  transition: opacity 0.15s;
-}
-
-.ds-aviso-btn:hover {
-  opacity: 0.88;
-}
-
-.ds-aviso-btn:focus-visible {
-  outline: 2px solid var(--cta);
-  outline-offset: 2px;
 }
 
 @media (min-width: 720px) {

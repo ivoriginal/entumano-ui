@@ -1,17 +1,30 @@
+/* Botón único de la familia «en tu mano». Modelo: los botones del aviso de cookies (Ivo, 1-dic-2026).
+   Todas las webs usan esta geometría y esta letra; cambian solo los colores entre variantes. */
 .ds-btn {
-  font: var(--type-ui);
-  min-height: 52px;
-  padding: 12px 20px;
-  border-radius: var(--radius-md);
-  border: 1.5px solid var(--cta);
-  background: var(--cta);
-  color: var(--cta-ink);
-  cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
+  min-height: 44px;
+  padding: 9px 16px;
+  border: 1px solid var(--cta);
+  border-radius: var(--radius-md);
+  background: var(--cta);
+  color: var(--cta-ink);
+  font: var(--weight-semibold) var(--text-sm) / var(--leading-snug) var(--font-body);
+  white-space: nowrap;
   text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.15s, border-color 0.15s;
+}
+
+.ds-btn:hover:not(:disabled) {
+  opacity: 0.88;
+}
+
+.ds-btn:focus-visible {
+  outline: 2px solid var(--cta);
+  outline-offset: 2px;
 }
 
 .ds-btn:disabled {
@@ -21,6 +34,7 @@
   cursor: not-allowed;
 }
 
+/* Secundario: misma forma y letra, sin relleno. */
 .ds-btn--ghost {
   background: transparent;
   color: var(--ink);
@@ -28,16 +42,12 @@
 }
 
 .ds-btn--ghost:hover:not(:disabled) {
+  opacity: 1;
   border-color: var(--ink);
 }
 
+/* Compacto (filas densas). El área táctil mínima sigue siendo la del normal salvo aquí. */
 .ds-btn--sm {
-  min-height: 44px;
-  padding: 10px 12px;
-  font-size: var(--text-sm);
-}
-
-.ds-btn:focus-visible {
-  outline: 2px solid var(--cta);
-  outline-offset: 3px;
+  min-height: 36px;
+  padding: 6px 12px;
 }
