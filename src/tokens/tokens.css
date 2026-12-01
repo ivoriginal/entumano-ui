@@ -32,6 +32,9 @@
   --good-fill: #1b7a4e;
   --near-fill: #8a6a12;
   --bad-fill: #9f1510;
+  /* Ámbar para barras, puntos y gráficos (sin texto encima). --near y --near-fill son
+   * casi igual de oscuros que el verde y en una barra junto a él no se distinguen. */
+  --near-bar: #c9a227; /* el dorado del DS (--chart-4, --spain-gold) */
   /* «No vota» / ausente: neutro, ni a favor ni en contra. */
   --ausente: #75726d;
 
@@ -129,6 +132,7 @@
     --good-fill: #1b7a4e;
     --near-fill: #8a6a12;
     --bad-fill: #9f1510;
+    --near-bar: #e0b04d;
     --ausente: #9a9893;
   }
 }
@@ -149,6 +153,7 @@
   --good-fill: #1b7a4e;
   --near-fill: #8a6a12;
   --bad-fill: #9f1510;
+  --near-bar: #e0b04d;
   --ausente: #9a9893;
 }
 

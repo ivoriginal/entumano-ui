@@ -49,6 +49,8 @@
   --si-fill: var(--good-fill);
   --no-fill: var(--bad-fill);
   --abstencion-fill: var(--near-fill);
+  /* Barras, puntos y gráficos de abstención (sin texto encima). */
+  --abstencion-bar: var(--near-bar);
 
   --spain-red: var(--bad);
   --spain-gold: #c9a227;
@@ -90,6 +92,8 @@
   --si-fill: var(--good-fill);
   --no-fill: var(--bad-fill);
   --abstencion-fill: var(--near-fill);
+  /* Barras, puntos y gráficos de abstención (sin texto encima). */
+  --abstencion-bar: var(--near-bar);
 
   --spain-red: var(--bad);
   --spain-gold: #e0c35a;

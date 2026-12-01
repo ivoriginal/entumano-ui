@@ -16,7 +16,7 @@
 }
 
 .ds-tick--near {
-  background: var(--near);
+  background: var(--near-bar);
 }
 
 .ds-tick--miss {
