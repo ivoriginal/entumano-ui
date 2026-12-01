@@ -46,7 +46,7 @@ export const lightColors: ColorTokens = {
   bad: "#9f1510",
   goodFill: "#1b7a4e",
   nearFill: "#8a6a12",
-  nearBar: "#e09a1a",
+  nearBar: "#c9a227",
   badFill: "#9f1510",
   ausente: "#75726d",
 };

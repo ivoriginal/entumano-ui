@@ -34,7 +34,7 @@
   --bad-fill: #9f1510;
   /* Ámbar para barras, puntos y gráficos (sin texto encima). --near y --near-fill son
    * casi igual de oscuros que el verde y en una barra junto a él no se distinguen. */
-  --near-bar: #e09a1a;
+  --near-bar: #c9a227; /* el dorado del DS (--chart-4, --spain-gold) */
   /* «No vota» / ausente: neutro, ni a favor ni en contra. */
   --ausente: #75726d;
 
