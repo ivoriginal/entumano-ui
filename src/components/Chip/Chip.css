@@ -21,9 +21,20 @@
   outline-offset: 2px;
 }
 
+/* Filtro activo: fondo claro, borde oscuro y ✓. Nunca relleno sólido,
+   que se confunde con un botón principal. */
 .ds-chip--active {
   background: var(--track);
   border-color: var(--ink);
+  font-weight: var(--weight-semibold, 600);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+.ds-chip--active::before {
+  content: "✓";
+  content: "✓" / "";
 }
 
 @media (min-width: 1024px) {

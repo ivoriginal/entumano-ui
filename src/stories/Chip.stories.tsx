@@ -6,6 +6,14 @@ const meta = {
   title: "Dominio/Chip",
   component: Chip,
   args: { active: false, onClick: () => {}, children: "Todas" },
+  parameters: {
+    docs: {
+      description: {
+        component:
+          "Píldora de filtro. Activa: fondo claro, borde oscuro y ✓ delante. No lleva relleno sólido, reservado al botón principal (`Button`), para que un filtro puesto no parezca una acción.",
+      },
+    },
+  },
 } satisfies Meta<typeof Chip>;
 
 export default meta;
