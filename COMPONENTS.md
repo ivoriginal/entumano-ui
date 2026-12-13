@@ -10,7 +10,7 @@ Análisis de `elcongresoentumano` (uso real en rutas/componentes) cruzado con el
 | `inkOnColor` + `--*-fill` | logos partido, badges sí/no | a11y: tinta sobre color oficial; fills oscuros con blanco |
 | `Button` | `ui/button` (24 imports) | Sustituir en trial selectivo |
 | `Card` | `ui/card` + `.card` producto | Radios distintos (14 vs sm) |
-| `Eyebrow` | `.kicker` | Mono uppercase |
+| `Eyebrow` | `.kicker` | Mono meta (`--type-eyebrow`) |
 | `Choice` | botones V/F quiz | `datos-que-no-imaginabas`, quizzes |
 | `Verdict` | chips acierto/fallo | Quiz + contraste |
 | `ProgressTicks` | `<progress>` / ticks | Quiz |
@@ -69,9 +69,13 @@ Escala en `tokens.css`. Preferir roles (`font: var(--type-title)`); átomos solo
 | `--type-title` / `--type-stat` | Títulos de card / cifras |
 | `--type-lead` / `--type-body` / `--type-caption` | Lectura |
 | `--type-ui` / `--type-label` | Botones, pills, tags |
-| `--type-eyebrow` / `--type-meta` | Mono uppercase |
+| `--type-eyebrow` / `--type-meta` | Mono meta (IBM Plex Mono, xs) |
 
 Leading fijo: `none 1` · `tight 1.2` · `snug 1.4` · `normal 1.5` · `relaxed 1.75`. Story: Foundation → Tokens → Type.
+
+### Sin mayúsculas sostenidas
+
+En las webs **en tu mano** no usar `text-transform: uppercase` ni cadenas en mayúsculas para etiquetas, meta, kickers o chips. Los componentes del DS ya no fuerzan mayúsculas (`Eyebrow`, `LeyCard`, `GrupoTag`, `Verdict`). **Excepción:** siglas de partido o entidades en el contenido que pasa cada web por props (PP, PSOE, VOX, etc.).
 
 ## Regla de color (tras trial B&W)
 

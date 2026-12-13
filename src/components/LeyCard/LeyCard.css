@@ -46,8 +46,6 @@
 
 .ds-ley__kicker {
   font: var(--type-eyebrow);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
 }
 
 .ds-ley__estado {

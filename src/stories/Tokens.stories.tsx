@@ -38,7 +38,7 @@ const TYPE_ROLES = [
   {
     name: "stat",
     token: "--type-stat",
-    sample: "167 NO",
+    sample: "167 no",
     note: "Cifras de recuento en cards.",
   },
   {
@@ -70,24 +70,20 @@ const TYPE_ROLES = [
   {
     name: "label",
     token: "--type-label",
-    sample: "SÍ · NO · ABSTENCIÓN",
+    sample: "Sí · No · Abstención",
     note: "Pills, tags compactos.",
   },
   {
     name: "eyebrow",
     token: "--type-eyebrow",
     sample: "Vivienda",
-    note: "Mono uppercase + tracking meta.",
-    tracking: "var(--tracking-meta)",
-    transform: "uppercase" as const,
+    note: "Mono meta (sin mayúsculas sostenidas).",
   },
   {
     name: "meta",
     token: "--type-meta",
     sample: "Fuente · BOE · 27 abr 2023",
     note: "Meta con leading snug.",
-    tracking: "var(--tracking-meta)",
-    transform: "uppercase" as const,
   },
 ] as const;
 
@@ -118,8 +114,6 @@ function TokensBoard() {
         <p
           style={{
             font: "var(--type-eyebrow)",
-            letterSpacing: "var(--tracking-meta)",
-            textTransform: "uppercase",
             color: "var(--text-muted)",
             margin: 0,
           }}
@@ -183,8 +177,6 @@ function TypeBoard() {
         <p
           style={{
             font: "var(--type-eyebrow)",
-            letterSpacing: "var(--tracking-meta)",
-            textTransform: "uppercase",
             color: "var(--text-muted)",
             margin: 0,
           }}
@@ -238,8 +230,6 @@ function TypeBoard() {
               <code
                 style={{
                   font: "var(--type-meta)",
-                  letterSpacing: "var(--tracking-meta)",
-                  textTransform: "uppercase",
                   color: "var(--text-muted)",
                 }}
               >
@@ -259,7 +249,6 @@ function TypeBoard() {
                 margin: 0,
                 font: `var(${role.token})`,
                 letterSpacing: "tracking" in role ? role.tracking : undefined,
-                textTransform: "transform" in role ? role.transform : undefined,
               }}
             >
               {role.sample}
@@ -282,8 +271,6 @@ function TypeBoard() {
           style={{
             margin: 0,
             font: "var(--type-eyebrow)",
-            letterSpacing: "var(--tracking-meta)",
-            textTransform: "uppercase",
             color: "var(--text-muted)",
           }}
         >
@@ -334,7 +321,8 @@ function TypeBoard() {
         <p style={{ margin: 0, font: "var(--type-caption)", color: "var(--text-muted)" }}>
           Familias: <code>--font-display</code>, <code>--font-body</code>,{" "}
           <code>--font-mono</code>. Tracking: <code>--tracking-display</code>,{" "}
-          <code>--tracking-title</code>, <code>--tracking-meta</code>.
+          <code>--tracking-title</code> (títulos display). No usar mayúsculas
+          sostenidas en UI.
         </p>
       </section>
     </div>

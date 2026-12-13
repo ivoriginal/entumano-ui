@@ -67,7 +67,8 @@
 
   --tracking-display: -0.02em;
   --tracking-title: -0.01em;
-  --tracking-meta: 0.1em;
+  /* Antes abría meta en mayúsculas; sin uppercase dejar en normal. */
+  --tracking-meta: normal;
 
   --weight-regular: 400;
   --weight-medium: 500;
