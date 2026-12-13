@@ -1,7 +1,5 @@
 .ds-eyebrow {
   font: var(--type-eyebrow);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
   color: var(--text-muted);
   margin: 0;
 }
