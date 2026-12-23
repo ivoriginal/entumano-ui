@@ -1,7 +1,7 @@
 {
   "name": "@entumano/ui",
   "private": false,
-  "version": "0.0.15",
+  "version": "0.0.16",
   "type": "module",
   "description": "Design system for the «en tu mano» brand (web + apps)",
   "sideEffects": [
@@ -14,6 +14,7 @@
     "./ink": "./src/lib/ink-on-color.ts",
     "./bridge-shadcn.css": "./src/tokens/bridge-shadcn.css",
     "./base.css": "./src/styles/base.css",
+    "./web.css": "./src/styles/web.css",
     "./package.json": "./package.json"
   },
   "files": [

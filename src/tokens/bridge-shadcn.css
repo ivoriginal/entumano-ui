@@ -11,6 +11,9 @@
 @import "./tokens.css";
 
 :root {
+  /* Tailwind/shadcn: rounded-sm 6 px, rounded-md 8 px, rounded-lg 10 px. */
+  --radius: 10px;
+
   --background: var(--bg);
   --foreground: var(--ink);
   --card: var(--surface);
@@ -37,7 +40,6 @@
   --input: var(--line);
   --ring: var(--cta);
   --paper: var(--surface);
-  --ink: var(--ink);
 
   /* Voto / resultado — color real.
    * --si/--no/--abstencion: texto e iconos.

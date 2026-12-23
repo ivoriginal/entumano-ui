@@ -4,7 +4,7 @@
   gap: 8px;
   margin: 0;
   padding: 7px 11px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-sm);
   border: 1px solid currentColor;
   font: var(--weight-semibold) var(--text-xs) / var(--leading-tight) var(--font-mono);
   letter-spacing: 0.04em;
