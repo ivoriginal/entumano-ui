@@ -1,34 +1,62 @@
-.ds-chip {
+/* Filtro. Una sola forma en toda la familia: 36 px de alto y el radio de los botones.
+   `.filtro-pill` es el mismo chip en las webs que aún lo montan sobre shadcn. */
+.ds-chip,
+.filtro-pill {
+  display: inline-flex;
   flex: none;
-  min-height: 32px;
-  padding: 4px 12px;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  height: auto;
+  padding: 6px 12px;
   border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  background: transparent;
+  border-radius: var(--radius-md);
+  background: var(--surface);
   color: var(--ink);
-  font: var(--weight-medium) var(--text-xs) / var(--leading-snug) var(--font-body);
+  font: var(--weight-medium) var(--text-sm) / 1.4 var(--font-body);
+  text-align: left;
+  text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
-  transition: background 0.15s, border-color 0.15s;
+  box-shadow: none;
+  transition: border-color 0.15s, background 0.15s;
 }
 
-.ds-chip:hover {
-  background: var(--track);
+.ds-chip:hover:not(:disabled),
+.filtro-pill:hover:not(:disabled) {
+  border-color: var(--text-muted);
 }
 
-.ds-chip:focus-visible {
+.ds-chip:focus-visible,
+.filtro-pill:focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 
-.ds-chip--active {
-  background: var(--track);
-  border-color: var(--ink);
+.ds-chip:disabled,
+.filtro-pill:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
-@media (min-width: 1024px) {
-  .ds-chip {
-    white-space: normal;
-    text-align: left;
-  }
+/* Elegido: fondo claro, borde oscuro y ✓. Nunca relleno sólido, que se lee como botón principal. */
+.ds-chip--active,
+.ds-chip[aria-pressed="true"],
+.ds-chip[aria-current="page"],
+.filtro-pill[aria-pressed="true"],
+.filtro-pill[aria-checked="true"],
+.filtro-pill[aria-current="page"] {
+  border-color: var(--ink);
+  background: var(--track);
+  font-weight: var(--weight-semibold);
+}
+
+.ds-chip--active::before,
+.ds-chip[aria-pressed="true"]::before,
+.ds-chip[aria-current="page"]::before,
+.filtro-pill[aria-pressed="true"]::before,
+.filtro-pill[aria-checked="true"]::before,
+.filtro-pill[aria-current="page"]::before {
+  content: "✓";
+  content: "✓" / "";
 }

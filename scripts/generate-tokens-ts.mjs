@@ -72,6 +72,7 @@ const COLOR_KEYS = [
   "bad",
   "good-fill",
   "near-fill",
+  "near-bar",
   "bad-fill",
   "ausente",
 ];
@@ -120,6 +121,8 @@ export type ColorTokens = {
   /** Fondos sólidos con tinta clara (≥4,5:1) */
   goodFill: string;
   nearFill: string;
+  /** Ámbar para barras y gráficos (sin texto encima). */
+  nearBar: string;
   badFill: string;
   ausente: string;
 };
@@ -147,9 +150,10 @@ export const fontFamilies = {
 
 /** Radios en px (tokens.css --radius-*). */
 export const radii = {
-  sm: 3,
-  md: 10,
-  lg: 14,
+  sm: 6,
+  md: 8,
+  lg: 12,
+  logo: 10,
   pill: 999,
 } as const;
 

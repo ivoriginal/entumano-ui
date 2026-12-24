@@ -4,6 +4,14 @@ export type { ButtonProps, ButtonVariant, ButtonSize } from "./components/Button
 export { Card } from "./components/Card/Card";
 export type { CardProps } from "./components/Card/Card";
 
+export { CabeceraSitio } from "./components/CabeceraSitio/CabeceraSitio";
+export type { CabeceraSitioProps, EnlaceInicioProps } from "./components/CabeceraSitio/CabeceraSitio";
+
+export { SelectorLegislatura } from "./components/SelectorLegislatura/SelectorLegislatura";
+export type { SelectorLegislaturaProps, OpcionLegislatura } from "./components/SelectorLegislatura/SelectorLegislatura";
+
+export { Segmentado } from "./components/Segmentado/Segmentado";
+
 export { Eyebrow } from "./components/Eyebrow/Eyebrow";
 export type { EyebrowProps } from "./components/Eyebrow/Eyebrow";
 

@@ -22,6 +22,10 @@ Análisis de `elcongresoentumano` (uso real en rutas/componentes) cruzado con el
 | `Chip` | filtros leyes / histórico | `aria-pressed` |
 | `LeyCard` | home, catálogo | prop `as` para el `Link` del router; hijos = extras |
 | `LogoHemiciclo` | header, favicon | SVG `currentColor` |
+| `CabeceraSitio` | cabecera de Congreso, Senado y entumano.org | logo + nombre, `sub` justo debajo del nombre (selector de legislatura o frase), `nav` y `acciones` a la derecha de todo el bloque. `enlaceInicio` y los enlaces de `nav` los pinta el router de cada web. En móvil la navegación va en su fila y deja a la vista la sección activa |
+| `SelectorLegislatura` | bajo el nombre, en `CabeceraSitio` | lista con teclado (flechas, Inicio, Fin, Enter, Esc); `opciones` con `id`, `etiqueta` y `detalle` |
+| `Segmentado` | elegir entre dos o tres vistas | hijos `a`/`button`; el elegido lleva `aria-current`, `aria-pressed` o `aria-selected` |
+| `web.css` | base de página de las tres webs | títulos, `.seccion`, `.nav-tramo`, `.tarjeta`, `.scroll-x-oculto`. Se importa en capa: `@import "@entumano/ui/web.css" layer(components)` |
 | `ApoyoCapsula` / `ApoyoBotones` | todas las webs React | barra móvil + cápsula escritorio con scroll; botones blancos fijos; `onApoyo` para analítica; texto por props. Las Cortes (vanilla) copian el CSS de `ApoyoCapsula.css` |
 | `AvisoCookies` | todas las webs | aviso de analítica: barra fija abajo, Rechazar y Aceptar con el mismo peso; texto (con el `Link` a privacidad) como `children`; la web decide cuándo montarlo y guarda la elección en `onAceptar` / `onRechazar`. Publica su alto en `--ds-alto-aviso` y pone `ds-con-aviso` en `<body>`: `ApoyoCapsula` sube sola y cualquier botón fijo (chat) puede usar `calc(var(--ds-alto-aviso, 0px) + …)`. Las Cortes (vanilla) copian el CSS |
 | `PillElecciones` | hero de Congreso, Senado, Cortes | cuenta atrás 29N → constitución → legislatura; `as` para el `Link`; textos por props (y plantillas opcionales `plantillaElecciones` / `plantillaConstitucion` / `plantillaLegislatura` con `{dias}` y `{fecha}` para idiomas con otro orden, p. ej. euskera); fechas únicas en `fechas-29n.ts` (`ELECCIONES_29N`, `CONSTITUCION_CORTES`, `faseCiclo`). Las Cortes (vanilla) copian el CSS |
@@ -33,9 +37,7 @@ Los componentes de dominio **no importan datos**: reciben siglas, color, recuent
 
 | Componente | Notas |
 |------------|-------|
-| `SiteHeader` | Wordmark + nav; en app se reduce |
 | `SiteFooter` | fuentes / enlaces |
-| `PerfilNav` | sticky / scroll horizontal |
 | `BandaPrimaria` | hero `bg-primary` |
 | `NotaMetodo` | aviso metodológico |
 
@@ -58,6 +60,12 @@ El resto de `ui/*` (sidebar, calendar, carousel…) está en el kit pero casi no
 ## Fuera del DS (no es roadmap)
 
 Esto solo dice qué **no empaquetamos** en el design system: pantallas con datos/API (`SeguimientoVotaciones`, `MapaEspana`, `Patrimonio`, push…). No es una lista de trabajo; el roadmap de producto vive en los repos de web/app.
+
+## Radios y chips
+
+- `--radius-sm` 6 (etiquetas, sellos de voto) · `--radius-md` 8 (botones, chips, campos) · `--radius-lg` 12 (tarjetas, menús) · `--radius-logo` 10. La píldora queda solo para avatares, puntos y barras.
+- Un filtro puesto usa siempre `Chip` con `active`: fondo claro, borde oscuro y ✓. El relleno negro es del botón principal.
+- Interlineado normal (1,5) en lectura y 1,08 a 1,2 en títulos. Nada de `relaxed` en las webs.
 
 ## Tipografía
 

@@ -1,0 +1,164 @@
+/* Cabecera única de la familia «en tu mano».
+   Izquierda: logo + nombre y, debajo del nombre, `sub` (selector de legislatura).
+   Derecha: `acciones` (idioma y ⋮), centradas respecto a todo ese bloque.
+   La navegación va en una fila propia en móvil y en la misma fila desde 1024 px. */
+.ds-cab {
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.ds-cab__fila {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "marca acciones" "nav nav";
+  align-items: center;
+  column-gap: 12px;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 12px 20px 0;
+}
+
+.ds-cab__fila:not(:has(.ds-cab__nav)) {
+  padding-bottom: 12px;
+}
+
+.ds-cab__marca {
+  grid-area: marca;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 12px;
+  min-width: 0;
+}
+
+.ds-cab__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-logo);
+  background: var(--cta);
+  color: var(--cta-ink);
+}
+
+.ds-cab__logo svg {
+  width: 30px;
+  height: auto;
+}
+
+.ds-cab__texto {
+  display: grid;
+  justify-items: start;
+  gap: 3px;
+  min-width: 0;
+}
+
+.ds-cab__nombre {
+  max-width: 100%;
+  overflow: hidden;
+  color: inherit;
+  font: var(--weight-bold) 1rem / 1.2 var(--font-display);
+  letter-spacing: var(--tracking-title);
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ds-cab__sub {
+  max-width: 100%;
+  min-width: 0;
+  color: var(--text-muted);
+  font: var(--weight-regular) 0.8125rem / 1.4 var(--font-body);
+}
+
+.ds-cab__acciones {
+  grid-area: acciones;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-right: -8px;
+}
+
+.ds-cab__nav {
+  grid-area: nav;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 12px -20px 0;
+  padding: 0 20px;
+  overflow-x: auto;
+  border-top: 1px solid var(--line);
+  scrollbar-width: none;
+}
+
+.ds-cab__nav::-webkit-scrollbar {
+  display: none;
+}
+
+.ds-cab__nav > a,
+.ds-cab__nav > button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--ink);
+  font: var(--weight-medium) var(--text-sm) / 1.4 var(--font-body);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: inset 0 0 0 transparent;
+}
+
+.ds-cab__nav > a:hover,
+.ds-cab__nav > button:hover {
+  box-shadow: inset 0 -2px 0 var(--line);
+}
+
+.ds-cab__nav > a[aria-current="page"] {
+  box-shadow: inset 0 -2px 0 var(--ink);
+}
+
+.ds-cab a:focus-visible,
+.ds-cab__nav > button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.ds-cab__nav > :focus-visible {
+  outline-offset: -4px;
+}
+
+@media (min-width: 640px) {
+  .ds-cab__nombre {
+    font-size: 1.125rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ds-cab__fila {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "marca nav acciones";
+    column-gap: 28px;
+    padding: 12px 20px;
+  }
+
+  .ds-cab__nav {
+    justify-content: flex-end;
+    margin: 0;
+    padding: 0;
+    border-top: 0;
+  }
+
+  .ds-cab__acciones {
+    padding-left: 16px;
+    border-left: 1px solid var(--line);
+  }
+}

@@ -5,7 +5,7 @@
   gap: 4px;
   padding: 4px 10px;
   border: 1px solid var(--line);
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-sm);
   background: var(--surface);
   color: var(--text-muted);
   font: var(--weight-regular) var(--text-xs) / var(--leading-snug) var(--font-body);

@@ -2,9 +2,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font: var(--weight-semibold) var(--text-xs) / var(--leading-tight) var(--font-body);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: var(--weight-semibold) 0.8125rem / var(--leading-tight) var(--font-body);
 }
 
 .ds-grupo__dot {

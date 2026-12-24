@@ -63,7 +63,7 @@
   --leading-tight: 1.2;
   --leading-snug: 1.4;
   --leading-normal: 1.5;
-  --leading-relaxed: 1.75;
+  --leading-relaxed: 1.6;
 
   --tracking-display: -0.02em;
   --tracking-title: -0.01em;
@@ -82,11 +82,11 @@
     var(--font-mono);
   --type-label: var(--weight-semibold) var(--text-xs) / var(--leading-snug)
     var(--font-body);
-  --type-caption: var(--weight-regular) var(--text-sm) / var(--leading-relaxed)
+  --type-caption: var(--weight-regular) var(--text-sm) / var(--leading-snug)
     var(--font-body);
   --type-body: var(--weight-regular) var(--text-md) / var(--leading-normal)
     var(--font-body);
-  --type-lead: var(--weight-regular) var(--text-lg) / var(--leading-normal)
+  --type-lead: var(--weight-regular) var(--text-lg) / 1.45
     var(--font-body);
   --type-ui: var(--weight-semibold) var(--text-ui) / var(--leading-normal)
     var(--font-body);
@@ -98,9 +98,12 @@
   --type-score: var(--weight-black) var(--text-4xl) / var(--leading-none)
     var(--font-display);
 
-  --radius-sm: 3px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
+  /* sm: etiquetas y piezas dentro de otra · md: botones, chips, campos y pestañas
+   * lg: tarjetas y menús · logo: caja del logotipo · pill: solo avatares y puntos. */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-logo: 10px;
   --radius-pill: 999px;
 
   --space-1: 4px;

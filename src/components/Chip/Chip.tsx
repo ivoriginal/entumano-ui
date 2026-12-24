@@ -7,7 +7,7 @@ export type ChipProps = Omit<ButtonHTMLAttributes<HTMLButtonElement>, "onClick">
   children: ReactNode;
 };
 
-/** Filtro conmutable (`aria-pressed`). No se aplasta en filas con scroll horizontal. */
+/** Filtro conmutable (`aria-pressed`); activo = fondo claro, borde oscuro y ✓ (sin relleno sólido). No se aplasta en filas con scroll horizontal. */
 export function Chip({ active, onClick, className = "", children, ...rest }: ChipProps) {
   return (
     <button
