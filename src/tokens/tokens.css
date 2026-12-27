@@ -22,18 +22,19 @@
   --cta-ink: #ffffff;
 
   /* Semántica de resultado / voto — SÍ color.
-   * --good/--near/--bad: texto, iconos, bordes, leyendas.
-   * --*-fill: fondos sólidos con texto blanco (≥4,5:1). El ámbar claro
-   * no pasa con blanco; el fill va más oscuro. */
+   * --good/--bad: texto, iconos, bordes, leyendas. --near: solo puntos, iconos y bordes.
+   * --good-fill/--bad-fill: fondos sólidos con texto blanco (≥4,5:1).
+   * Abstención y «casi» son dorados y su texto va en tinta (--near-fill-ink, 7,6:1):
+   * oscurecer el dorado para que pase con blanco lo convierte en marrón. No volver a hacerlo. */
   --good: #1b7a4e;
-  --near: #8a6a12;
+  --near: #c9a227;
   /* Rojo oscuro (no ladrillo): ≥8:1 sobre blanco; fill con tinta blanca. */
   --bad: #9f1510;
   --good-fill: #1b7a4e;
-  --near-fill: #8a6a12;
+  --near-fill: #c9a227;
+  --near-fill-ink: #141414;
   --bad-fill: #9f1510;
-  /* Ámbar para barras, puntos y gráficos (sin texto encima). --near y --near-fill son
-   * casi igual de oscuros que el verde y en una barra junto a él no se distinguen. */
+  /* Dorado para barras, puntos y gráficos. */
   --near-bar: #c9a227; /* el dorado del DS (--chart-4, --spain-gold) */
   /* «No vota» / ausente: neutro, ni a favor ni en contra. */
   --ausente: #75726d;
@@ -133,7 +134,8 @@
     --bad: #ff6b5c;
     /* Fills se mantienen oscuros: blanco encima ≥4,5:1 */
     --good-fill: #1b7a4e;
-    --near-fill: #8a6a12;
+    --near-fill: #c9a227;
+  --near-fill-ink: #141414;
     --bad-fill: #9f1510;
     --near-bar: #e0b04d;
     --ausente: #9a9893;
@@ -154,7 +156,8 @@
   --near: #e0b04d;
   --bad: #ff6b5c;
   --good-fill: #1b7a4e;
-  --near-fill: #8a6a12;
+  --near-fill: #c9a227;
+  --near-fill-ink: #141414;
   --bad-fill: #9f1510;
   --near-bar: #e0b04d;
   --ausente: #9a9893;

@@ -13,7 +13,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const cssPath = path.join(root, "src/tokens/tokens.css");
 const outPath = path.join(root, "src/tokens/tokens.ts");
 
-const css = fs.readFileSync(cssPath, "utf8");
+// Sin comentarios: un «--good:» escrito en uno se leía como si fuera un valor.
+const css = fs.readFileSync(cssPath, "utf8").replace(/\/\*[\s\S]*?\*\//g, "");
 
 /** @param {string} block */
 function parseVars(block) {
@@ -72,6 +73,7 @@ const COLOR_KEYS = [
   "bad",
   "good-fill",
   "near-fill",
+  "near-fill-ink",
   "near-bar",
   "bad-fill",
   "ausente",
@@ -118,10 +120,11 @@ export type ColorTokens = {
   good: string;
   near: string;
   bad: string;
-  /** Fondos sólidos con tinta clara (≥4,5:1) */
+  /** Fondos sólidos. Verde y rojo con texto blanco; el dorado, con nearFillInk. */
   goodFill: string;
   nearFill: string;
-  /** Ámbar para barras y gráficos (sin texto encima). */
+  nearFillInk: string;
+  /** Dorado para barras y gráficos. */
   nearBar: string;
   badFill: string;
   ausente: string;

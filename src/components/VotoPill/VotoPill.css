@@ -14,5 +14,5 @@
 
 .ds-voto--si { --voto: var(--good); }
 .ds-voto--no { --voto: var(--bad); }
-.ds-voto--abstencion { --voto: var(--near); }
+.ds-voto--abstencion { background: var(--near-fill); border-color: var(--near-fill); color: var(--near-fill-ink); }
 .ds-voto--ausente { --voto: var(--ausente); }
