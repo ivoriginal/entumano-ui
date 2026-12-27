@@ -51,6 +51,7 @@
   --si-fill: var(--good-fill);
   --no-fill: var(--bad-fill);
   --abstencion-fill: var(--near-fill);
+  --abstencion-fill-ink: var(--near-fill-ink);
   /* Barras, puntos y gráficos de abstención (sin texto encima). */
   --abstencion-bar: var(--near-bar);
 
@@ -94,6 +95,7 @@
   --si-fill: var(--good-fill);
   --no-fill: var(--bad-fill);
   --abstencion-fill: var(--near-fill);
+  --abstencion-fill-ink: var(--near-fill-ink);
   /* Barras, puntos y gráficos de abstención (sin texto encima). */
   --abstencion-bar: var(--near-bar);
 

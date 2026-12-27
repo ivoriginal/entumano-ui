@@ -28,7 +28,7 @@
 .ds-relacion__btn--estimada {
   border-color: color-mix(in srgb, var(--near) 50%, transparent);
   background: color-mix(in srgb, var(--near) 14%, transparent);
-  color: var(--near);
+  color: var(--ink);
 }
 
 .ds-relacion__i {

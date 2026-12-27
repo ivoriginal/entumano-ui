@@ -23,10 +23,11 @@ export type ColorTokens = {
   good: string;
   near: string;
   bad: string;
-  /** Fondos sólidos con tinta clara (≥4,5:1) */
+  /** Fondos sólidos. Verde y rojo con texto blanco; el dorado, con nearFillInk. */
   goodFill: string;
   nearFill: string;
-  /** Ámbar para barras y gráficos (sin texto encima). */
+  nearFillInk: string;
+  /** Dorado para barras y gráficos. */
   nearBar: string;
   badFill: string;
   ausente: string;
@@ -42,10 +43,11 @@ export const lightColors: ColorTokens = {
   cta: "#141414",
   ctaInk: "#ffffff",
   good: "#1b7a4e",
-  near: "#8a6a12",
+  near: "#c9a227",
   bad: "#9f1510",
   goodFill: "#1b7a4e",
-  nearFill: "#8a6a12",
+  nearFill: "#c9a227",
+  nearFillInk: "#141414",
   nearBar: "#c9a227",
   badFill: "#9f1510",
   ausente: "#75726d",
@@ -64,7 +66,8 @@ export const darkColors: ColorTokens = {
   near: "#e0b04d",
   bad: "#ff6b5c",
   goodFill: "#1b7a4e",
-  nearFill: "#8a6a12",
+  nearFill: "#c9a227",
+  nearFillInk: "#141414",
   nearBar: "#e0b04d",
   badFill: "#9f1510",
   ausente: "#9a9893",
